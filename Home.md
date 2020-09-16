@@ -1,1 +1,3 @@
- # Grady's Tech Journal
+ # Sys140 Wiki
+ ## Course Journal
+ " [[sys140]]
