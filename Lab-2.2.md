@@ -1,0 +1,1 @@
+during the lab 2.2 I learned more about pinging IP addresses, mac addresses, arp, and how to use wire shark. Wire shark captures communication between systems. I noticed when adding myself to the wire shark group there was no information in the terminal saying that I joined and only saw that I joined after logging off twice. 
