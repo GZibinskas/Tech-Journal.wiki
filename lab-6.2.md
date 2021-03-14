@@ -1,0 +1,1 @@
+In the lab we were told to create a network from scratch. I didn't have much trouble setting up the networks but I did once connecting the networks. I wasn't able to ping a pc from one network to the other. I believe that it was something to do with the rip. It was the only thing I was confused with.
