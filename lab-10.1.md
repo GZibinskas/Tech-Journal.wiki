@@ -1,0 +1,1 @@
+In this lab we had to take routers and allow them to send pdu's back and forth. I enjoy doing these because they are easier to do. I didn't have any troube with the lab. to show the routes you use the command "show ip router".
