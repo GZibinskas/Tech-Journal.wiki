@@ -1,0 +1,1 @@
+I had trouble with matching up the ip address's and with ripv2. The Ip address problem was mostly on my end I go to fast with some stuff and don't realize I'm making mistakes. The rip part of the lab I have always sort of struggled with until now. I didn't realize I had to turn on rip v2 to configure the rip.
