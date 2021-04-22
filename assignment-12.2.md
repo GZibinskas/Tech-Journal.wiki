@@ -1,0 +1,1 @@
+I learned a large amount from this lab. I learned a new command called netsh that shows me all the connections on network. I found my connection and all the information on it from the encryption to how many bssid's are on it. I had trouble at first mostly from not knowing where to start.
