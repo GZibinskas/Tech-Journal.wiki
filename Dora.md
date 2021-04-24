@@ -1,0 +1,1 @@
+I had some trouble with the first part it didn't work at first but a few days later I tried again and it did. The second part I had more trouble with understanding what I was supposed to be looking for. some of the relevant data wasn't given making it difficult to complete.
